@@ -1,4 +1,12 @@
-# Relational Database & Executive Reporting System
+> **Portfolio classification:** Portfolio demonstration / hypothetical Terranova case study  
+> **Purpose:** Demonstrate Relational database design, SQL, VBA automation, data quality and executive reporting.  
+> **Data / confidentiality:** The repository is part of the Terranova hypothetical case study. Validate all database totals, currency conversions and catalogue counts against the workbook before publication.  
+> **Author:** Fernando Muñoz Rivadeneira · Quito, Ecuador  
+> **Related profile:** [Professional CV](https://fmunoz333.github.io/fernando-munoz-cv/) · [GitHub profile](https://github.com/fmunoz333)  
+> **Contact:** [fxmr.consult@gmail.com](mailto:fxmr.consult@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fernando-munoz-4737571)
+
+---
+# Terranova: Relational Database & Executive Reporting System
 
 ![Database](https://img.shields.io/badge/Database-Microsoft%20Access-A4373A?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/Query%20Language-SQL%20%28ACE%29-4479A1?style=for-the-badge)
@@ -62,8 +70,6 @@ It replaces scattered spreadsheets with a single source of truth that connects s
 | Saved analytical queries | **7**, including a parameterized search |
 | Report | **Site Profile** with **7 subreports** |
 
-<!-- TODO: confirm "45 items + 1 manual-adjustment row = 46 catalogue rows" matches your tblUnitCosts. State the exact EUR/USD rate (implied by the figures: about 1.16). -->
-
 ---
 
 ## 2. Headline Results
@@ -81,8 +87,6 @@ All figures are computed directly from the database.
 | **Schedule: consistently slightly late** | Of 736 milestones with a recorded finish, **612 (83%)** closed after plan by an average of **2.6 days**; none by more than 5 days | Small slips compound across 11 sequential milestones; manage them early |
 | **Transmission, Infrastructure and Permits slip most** | Average slip of 3.5, 3.3 and 3.2 days | Add buffers and earlier submission to protect these milestones |
 | **Progress snapshot** | 60 sites with construction finished, 45 sites ready, from 1,100 tracked milestones | Baseline for the next reporting cycle |
-
-<!-- TODO: confirm whether the per-milestone slip averages (3.5 / 3.3 / 3.2) are "when late" or over all completed milestones; qryScheduleSlipByMilestone in section 6.3 returns the "when late" figure. -->
 
 ---
 
@@ -132,8 +136,6 @@ erDiagram
         date FinishReal
     }
 ```
-
-<!-- TODO: verify cardinalities (1:1 vs 1:N) and key names against your Access relationship diagram. -->
 
 *Simplified view. Field names that contain spaces in Access (for example `[Unit Cost USD]`) are shown without spaces, and 7 further lookup tables are omitted. The full relationship diagram is in section 9.*
 
@@ -505,23 +507,26 @@ HAVING Count(*) > 1;
 
 ---
 
-## 👤 About the Author & Contact
+## 12. About the Author
 
-**Fernando Muñoz** — Senior Data Analyst / Project & Program Management Consultant  
-*30+ Years Leading Technology & Infrastructure Programs ($84M+ Portfolios)*
+**Fernando Muñoz**: Project and program leader with 30+ years of experience in telecommunications (BellSouth, Telefónica, Amdocs, SBA Communications). PMP, PSM I and two Six Sigma Black Belt certifications. Based in Quito, Ecuador; bilingual (Spanish and English).
 
-- **PMP® Certified** | **Scrum Master (PSM I)** | **Six Sigma Black Belt**
-- 🌐 **Interactive Portfolio:** [fmunoz333.github.io/fernando-munoz-cv](https://fmunoz333.github.io/fernando-munoz-cv/)
-- 💼 **Services & Consulting:** [fmunoz333.github.io/professional-services](https://fmunoz333.github.io/professional-services/)
-- 📧 **Email:** [fxmr.consult@gmail.com](mailto:fxmr.consult@gmail.com)
-- 🔗 **LinkedIn:** [linkedin.com/in/fernando-munoz-4737571](https://www.linkedin.com/in/fernando-munoz-4737571)
+Through **FxMr** I offer remote consulting to international clients in **project management, data analytics, database design and automation**.
+
+- Email: [fxmr.consult@gmail.com](mailto:fxmr.consult@gmail.com)
+- LinkedIn: [LinkedIn profile](https://www.linkedin.com/in/fernando-munoz-4737571)
+
+*Looking for a database built around your project questions? Get in touch.*
 
 ---
 
-<div align="center">
+## Author & professional context
 
-**⭐ If you find this project showcase useful, please consider giving it a star! ⭐**
+**Fernando Muñoz Rivadeneira** — Data Analyst, Project & Program Manager, and Technology & Operations Leader with 30+ years of experience across telecommunications, IT infrastructure, PMO governance, operational improvement, risk management, and business intelligence.
 
-Made by Fernando Muñoz
+This repository is part of my professional portfolio. The classification and data provenance stated at the top of this README define how its results should be interpreted.
 
-</div>
+- **Professional CV:** https://fmunoz333.github.io/fernando-munoz-cv/
+- **Professional services:** https://fmunoz333.github.io/professional-services/
+- **LinkedIn:** https://www.linkedin.com/in/fernando-munoz-4737571
+- **Email:** fxmr.consult@gmail.com
