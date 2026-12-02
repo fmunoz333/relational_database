@@ -522,7 +522,7 @@ Through **FxMr** I offer remote consulting to international clients in **project
 
 ## Author & professional context
 
-**Fernando Muñoz Rivadeneira** — Data Analyst, Project & Program Manager, and Technology & Operations Leader with 30+ years of experience across telecommunications, IT infrastructure, PMO governance, operational improvement, risk management, and business intelligence.
+**Fernando Muñoz Rivadeneira** — Project & Program Manager, Data Analyst, and Technology & Operations Leader with 30+ years of experience across telecommunications, IT infrastructure, PMO governance, operational improvement, risk management, and business intelligence.
 
 This repository is part of my professional portfolio. The classification and data provenance stated at the top of this README define how its results should be interpreted.
 
